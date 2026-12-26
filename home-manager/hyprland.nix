@@ -128,7 +128,7 @@ let
 		hl.bind(mainMod .. " + B", hl.dsp.exec_cmd(browser1))
 		hl.bind(mainMod .. " + SHIFT + B", hl.dsp.exec_cmd(browser2))
 		hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(discord))
-		hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd(screenshotter))
+		hl.bind("PRINT", hl.dsp.exec_cmd(screenshotter))
 		
 		-- Move focus
 		hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
