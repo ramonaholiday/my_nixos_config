@@ -35,7 +35,7 @@
                 delgens = "sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations";
                 lsgens = "sudo nix-env --profile /nix/var/nix/profiles/system --list-generations";
                 pff = "poweroff";
-                start = "hyprland";
+                gush = ''git add * && git commit -am "penis" && git push -f'';
                 xopen = "xdg-open";
   	};
   initContent = ''
