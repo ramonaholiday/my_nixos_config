@@ -46,12 +46,11 @@
   };
   
   imports = [
-  	#./anyrun.nix
-  	./vim.nix
   	./fastfetch.nix
   	./fuzzel.nix
   	./hyprland.nix
   	./themes.nix
+  	./vim.nix
         ./kitty.nix
         ./noctalia1.nix
   ];

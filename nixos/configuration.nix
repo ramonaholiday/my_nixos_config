@@ -187,6 +187,9 @@
         "wheel"
       ];
     };
+    users.extraGroups.vboxusers.members = [
+      "asusx515ea"
+    ];
     
     programs.zsh = {
       enable = true;
