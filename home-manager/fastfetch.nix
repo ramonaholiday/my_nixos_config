@@ -7,72 +7,43 @@
     enable = true;
     settings = {
       modules = [
-      	{
-      	  type = "title";
-      	  color = {
-      	  	"user" = "";
-      	  	"at" = "";
-      	  	"host" = "";
-      	  };
-      	}
-      	{
-      	  type = "separator";
-      	  string = "-";
-      	}
         {
           type = "memory";
           key = "Memory";
-          keyIcon = "";
-          keyColor = "green";
+          keyColor = "cyan";
         }
         {
           type = "disk";
           key = "Disk";
-          keyIcon = " ";
-          keyColor = "green";
-        }
-        {
-          type = "battery";
-          key = "Battery";
-          keyColor = "green";
-        }
-        {
-          type = "separator";
-          string = "-";
+          keyColor = "cyan";
         }
         {
           type = "os";
           key = "OS";
-          keyColor = "yellow";
+          keyColor = "magenta";
         }
         {
           type = "packages";
           key = "Pkgs";
-          keyColor = "yellow";
+          keyColor = "white";
         }
         {
           type = "shell";
           key = "SH";
-          keyColor = "yellow";
+          keyColor = "magenta";
         }
         {
           type = "wm";
           key = "WM";
-          keyColor = "yellow";
+          keyColor = "cyan";
         }
         {
           type = "uptime";
           key = "Uptime";
-          keyIcon = "";
-          keyColor = "blue";
-        }
-        {
-          type = "separator";
-          string = "-";
+          keyColor = "cyan";
         }
         {
           type = "colors";
-          keyIcon = "󰘍";
           symbol = "block";
           paddingLeft = 0;
           block = {
