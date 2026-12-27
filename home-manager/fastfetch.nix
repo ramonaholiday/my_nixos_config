@@ -42,9 +42,6 @@
           key = "Uptime";
           keyColor = "cyan";
         }
-        {
-          type = "separator";
-        }
       ];
     };
   };
