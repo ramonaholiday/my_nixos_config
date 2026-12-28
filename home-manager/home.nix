@@ -37,6 +37,9 @@
                 pff = "poweroff";
                 gush = ''git add * && git commit -am "penis" && git push -f'';
                 xopen = "xdg-open";
+                ed = "vim";
+                flupd = "cd ~/my_nixos_config && nix flake update";
+                
   	};
   initContent = ''
   	PROMPT=""$'\n'" %~ "$'\n'" > "

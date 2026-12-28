@@ -593,7 +593,7 @@
 	            	            "settings_expand_all_groups" = false;
 	            	            "shared_gl_context" = true;
 	            	            "animation" = {
-	            	              "enabled" = true;
+	            	              "enabled" = false;
 	            	              "speed" = 1;
 	            	            };
 	            	            "avatar_path" = "";
