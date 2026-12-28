@@ -34,14 +34,14 @@ let
 		
 		        resize_on_border = true,
 		        allow_tearing = false,
-		        layout = "dwindle",
+		        layout = "scrolling",
 		    },
 		
 		    decoration = {
 		        rounding = 10,
-		        rounding_power = 5,
+		        rounding_power = 2,
 		        active_opacity = 1,
-		        inactive_opacity = 1,
+		        inactive_opacity = 0,
 		        shadow = {
 		            enabled      = true,
 		            range        = 4,
@@ -121,16 +121,14 @@ let
                 hl.curve("linear", { type = "bezier", points = { {0, 0}, {1, 1} }})
                 hl.curve("almostLinear", { type = "bezier", points = { {0.5, 0.5}, {0.75, 1} }})
                 hl.curve("quick", { type = "bezier", points = { {0.15, 0}, {0.1, 1} }})
+                hl.curve("easy", { type = "spring", mass = 1, stiffness = 238.1191, damping = 24.21279333 })
 
-                hl.curve("easy",           { type = "spring", mass = 1, stiffness = 238.1191, damping = 24.21279333 })
                 hl.animation({ leaf = "global", enabled = true, speed = 10, bezier = "default" })
                 hl.animation({ leaf = "border", enabled = true,  speed = 5.39, bezier = "easeOutQuint" })
-                hl.animation({ leaf = "windows", enabled = true,  speed = 4.79, spring = "easy", style = "gnomed" })
+                hl.animation({ leaf = "windows", enabled = true,  speed = 4.79, spring = "easy", style = "slide" })
                 hl.animation({ leaf = "fade", enabled = true,  speed = 3.03, bezier = "quick" })
                 hl.animation({ leaf = "layers", enabled = true,  speed = 3.81, bezier = "easeOutQuint" })
-                hl.animation({ leaf = "fadeLayersIn", enabled = true,  speed = 1.79, bezier = "almostLinear" })
-                hl.animation({ leaf = "fadeLayersOut", enabled = true,  speed = 1.39, bezier = "almostLinear" })
-                hl.animation({ leaf = "workspaces", enabled = true,  speed = 1.94, bezier = "almostLinear", style = "slidefade" })
+                hl.animation({ leaf = "workspaces", enabled = true,  speed = 1.94, bezier = "linear", style = "slidefade" })
                 hl.animation({ leaf = "zoomFactor", enabled = true, speed = 7, bezier = "quick" })
 		
 		local mainMod = "SUPER"
@@ -204,9 +202,6 @@ let
 		    float = true,
                 })
 
-                hl.window_rule({ name = "librewolfscrollwidth", match = { class = "librewolf" }, scrolling_width = 1 })
-                hl.window_rule({ name = "chromiumscrollwidth", match = { class = "chromium" }, scrolling_width = 1 })
-		
 		hl.on("hyprland.start", function()
 		  hl.exec_cmd("noctalia")
 		end)
