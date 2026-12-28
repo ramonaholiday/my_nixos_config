@@ -29,7 +29,7 @@ let
 		
 		        col = {
 		            active_border   = { colors = {"rgba(cba6f7ff)"}, angle = 0 },
-		            inactive_border   = { colors = {"rgba(1e1e2eff)"}, angle = 0 },
+		            inactive_border   = { colors = {"rgba(1e1e2e00)"}, angle = 0 },
 		        },
 		
 		        resize_on_border = true,
@@ -41,7 +41,7 @@ let
 		        rounding = 10,
 		        rounding_power = 2,
 		        active_opacity = 1,
-		        inactive_opacity = 0,
+		        inactive_opacity = 1,
 		        shadow = {
 		            enabled      = true,
 		            range        = 4,
