@@ -655,7 +655,7 @@
 	            	              "empty_color" = "primary";
 	            	              "focused_color" = "secondary";
 	            	              "occupied_color" = "primary";
-	            	              "style" = "focus_hint";
+	            	              "style" = "minimal";
 	            	              "type" = "workspaces";
 	            	              "capsule_border_width" = 2;
 	            	              "capsule_radius" = "auto";
@@ -714,7 +714,7 @@
 	            	            };
 	            	            "active_window" = {
 	            	              "type" = "active_window";
-	            	              "display" = "text_only";
+	            	              "display" = "icon_and_text";
 	            	              "empty_label" = "Noctalia Shell";
 	            	              "icon_size" = 16;
 	            	              "max_length" = 800;
