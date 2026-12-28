@@ -21,6 +21,10 @@
 
   networking.networkmanager.enable = true;
 
+  programs.tack = {
+    enable = true;
+  };
+
   time.timeZone = "Europe/Bucharest";
   i18n.defaultLocale = "en_US.UTF-8";
   i18n.extraLocaleSettings = {
@@ -43,14 +47,8 @@
   		wayland.enable = true;
   	};
   };
-
-  /*qt = {
-  	enable = true;
-  	style = "breeze";
-  	platformTheme = "kde";
-  };
   
-  services.desktopManager.plasma6.enable = true;
+  /*services.desktopManager.plasma6.enable = true;
   environment.plasma6.excludePackages = with pkgs; [
       kdePackages.akonadi
       kdePackages.akregator
