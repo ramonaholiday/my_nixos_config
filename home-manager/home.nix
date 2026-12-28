@@ -33,13 +33,13 @@
   		mntsda1_3 = "mount /dev/sda1 /mount/point3";
   		rb = "cd ~/my_nixos_config && ./rebuild.nu -f";
                 delgens = "sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations";
-                lsgens = "sudo nix-env --profile /nix/var/nix/profiles/system --list-generations";
-                pff = "poweroff";
-                gush = ''git add * && git commit -am "penis" && git push -f'';
-                xopen = "xdg-open";
                 ed = "vim";
-                flupd = "cd ~/my_nixos_config && nix flake update";
-                
+                ednoc1 = "cd ~/my_nixos_config && vim home-manager/noctalia1.nix";
+                gush = ''git add * && git commit -am "penis" && git push -f'';
+                lsgens = "sudo nix-env --profile /nix/var/nix/profiles/system --list-generations";
+                pf = "poweroff";
+                xopen = "xdg-open";
+                flupd = "cd ~/my_nixos_config && nix flake update nixpkgs home-manager";
   	};
   initContent = ''
   	PROMPT=""$'\n'" %~ "$'\n'" > "
