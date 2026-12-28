@@ -43,7 +43,14 @@
   	};
   initContent = ''
   	PROMPT=""$'\n'" %~ "$'\n'" > "
-  	fortune | cowsay -f tux
+        echo '
+        .--.
+       |o_o |      ______       ______
+       |:_/ |           /      l          l      l
+      //   \ \         /       l______    l______l
+     (|     | )       /               l   l      l
+    /`\_   _/`\      /______    ______l   l      l
+    \___)=(___/'
   '';
   	#zprof.enable = true;
   };
