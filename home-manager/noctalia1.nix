@@ -714,7 +714,7 @@
 	            	            };
 	            	            "active_window" = {
 	            	              "type" = "active_window";
-	            	              "display" = "icon_and_text";
+	            	              "display" = "text_only";
 	            	              "empty_label" = "Noctalia Shell";
 	            	              "icon_size" = 16;
 	            	              "max_length" = 800;
