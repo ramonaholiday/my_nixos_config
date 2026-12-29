@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
-    catppuccin.url = "github:catppuccin/nix";
+    catppuccin.url = "github:catppuccin/nix/866d2ed4c1f72c0ace53edfbfbc970971c635c70";
     
     home-manager = {
       url = "github:nix-community/home-manager";
@@ -15,7 +15,7 @@
     };
 
     noctalia = {
-      url = "github:noctalia-dev/noctalia";
+      url = "github:noctalia-dev/noctalia/1da7c408fbd34a815b65dc43bbe3d7e399c6338e";
       inputs.nixpkgs.follows = "nixpkgs";
     };
     

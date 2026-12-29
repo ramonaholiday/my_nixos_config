@@ -31,7 +31,7 @@
   		mntsda1_1 = "mount /dev/sda1 /mount/point1";
   		mntsda1_2 = "mount /dev/sda1 /mount/point2";
   		mntsda1_3 = "mount /dev/sda1 /mount/point3";
-  		rb = "cd ~/my_nixos_config && ./rebuild.sh -f";
+  		rb = "cd ~/my_nixos_config && ./rebuild.sh";
                 delgens = "sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations";
                 ed = "vim";
                 ednoc1 = "cd ~/my_nixos_config && vim home-manager/noctalia1.nix";
