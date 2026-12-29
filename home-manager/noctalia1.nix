@@ -32,7 +32,7 @@
 	            	              "command" = "";
 	            	            };
 	            	            "delay_ms" = 50;
-	            	            "enabled" = true;
+	            	            "enabled" = false;
 	            	            "bottom_left" = {
 	            	              "action" = "none";
 	            	              "command" = "";
