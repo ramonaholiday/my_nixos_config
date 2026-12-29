@@ -22,20 +22,21 @@ let
 
 		hl.config({
 		    general = {
-		        gaps_in = 0,
-		        gaps_out = 0,
+		        gaps_in = 5,
+		        gaps_out = 10,
 		
 		        border_size = 1,
 		
 		        col = {
-		            active_border   = { colors = {"rgba(cba6f7ff)"}, angle = 0 },
-		            inactive_border   = { colors = {"rgba(1e1e2e00)"}, angle = 0 },
+		            active_border = { colors = {"rgba(cba6f7ff)"}, angle = 0 },
+		            inactive_border = { colors = {"rgba(1e1e2e00)"}, angle = 0 },
 		        },
 		
 		        resize_on_border = true,
 		        allow_tearing = false,
+		        -- layout = "dwindle",
+		        layout = "master",
 		        -- layout = "scrolling",
-		        layout = "dwindle",
 		    },
 		
 		    decoration = {
@@ -44,16 +45,16 @@ let
 		        active_opacity = 1,
 		        inactive_opacity = 1,
 		        shadow = {
-		            enabled      = true,
-		            range        = 4,
+		            enabled = true,
+		            range = 4,
 		            render_power = 3,
-		            color        = 0xee1a1a1a,
+		            color = 0xee1a1a1a,
 		        },
 		        blur = {
-		            enabled   = true,
-		            size      = 3,
-		            passes    = 1,
-		            vibrancy  = 0.1696,
+		            enabled = true,
+		            size = 3,
+		            passes = 1,
+		            vibrancy = 0.1696,
 		        },
 		    },
 		
@@ -204,7 +205,8 @@ let
                 })
 
 		hl.on("hyprland.start", function()
-		  hl.exec_cmd("noctalia")
+		  hl.exec_cmd("swaybg -m fill -i ~/my_nixos_config/home-manager/nixos.png")
+		  -- hl.exec_cmd("noctalia")
 		end)
 	'';
 in {
