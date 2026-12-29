@@ -27,10 +27,7 @@
   		edflake = "cd ~/my_nixos_config && vim flake.nix";
   		edhome = "cd ~/my_nixos_config && vim home-manager/home.nix";
   		edhypr = "cd ~/my_nixos_config && vim home-manager/hyprland.nix";
-  		mntsda1_0 = "mount /dev/sda1 /mount/point0";
-  		mntsda1_1 = "mount /dev/sda1 /mount/point1";
-  		mntsda1_2 = "mount /dev/sda1 /mount/point2";
-  		mntsda1_3 = "mount /dev/sda1 /mount/point3";
+  		mntsda1 = "mount /dev/sda1 /mnt";
   		rb = "cd ~/my_nixos_config && ./rebuild.sh";
                 delgens = "sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations";
                 ed = "vim";
@@ -42,7 +39,7 @@
                 flupd = "cd ~/my_nixos_config && nix flake update nixpkgs home-manager";
   	};
   initContent = ''
-        PROMPT="%W, %*"$'\n'" %~ "$'\n'" > "
+        PROMPT=""$'\n'" %~ "$'\n'" > "
         fortune | cowsay -f tux
   '';
         #zprof.enable = true;
@@ -64,7 +61,8 @@
   	./themes.nix
   	./vim.nix
         ./kitty.nix
-        ./noctalia1.nix
+        #./noctalia1.nix
+        ./noctalia2.nix
   ];
   
   services.hyprpolkitagent.enable = true;
