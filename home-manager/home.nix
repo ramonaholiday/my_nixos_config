@@ -31,7 +31,7 @@
   		mntsda1_1 = "mount /dev/sda1 /mount/point1";
   		mntsda1_2 = "mount /dev/sda1 /mount/point2";
   		mntsda1_3 = "mount /dev/sda1 /mount/point3";
-  		rb = "cd ~/my_nixos_config && ./rebuild.nu -f";
+  		rb = "cd ~/my_nixos_config && ./rebuild.sh -f";
                 delgens = "sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations";
                 ed = "vim";
                 ednoc1 = "cd ~/my_nixos_config && vim home-manager/noctalia1.nix";
@@ -42,7 +42,7 @@
                 flupd = "cd ~/my_nixos_config && nix flake update nixpkgs home-manager";
   	};
   initContent = ''
-        PROMPT=""$'\n'" %~ "$'\n'" > "
+        PROMPT="%W, %*"$'\n'" %~ "$'\n'" > "
         fortune | cowsay -f tux
   '';
         #zprof.enable = true;

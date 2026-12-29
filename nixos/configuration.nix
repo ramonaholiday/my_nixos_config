@@ -233,7 +233,6 @@
 		luciole
 		mako
 		nix-search-tv
-		nushell
                 papirus-icon-theme
 		pfetch
 		python3
