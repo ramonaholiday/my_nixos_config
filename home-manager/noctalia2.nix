@@ -913,7 +913,7 @@
       "icon_size" = 16;
       "max_length" = 800;
       "min_length" = 0;
-      "show_empty_label" = true;
+      "show_empty_label" = false;
       "title_scroll" = "none";
       "type" = "active_window";
       "display" = "text_only";
