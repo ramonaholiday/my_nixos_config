@@ -42,17 +42,19 @@
                 flupd = "cd ~/my_nixos_config && nix flake update nixpkgs home-manager";
   	};
   initContent = ''
-  	PROMPT=""$'\n'" %~ "$'\n'" > "
-        echo '
+        PROMPT=""$'\n'" %~ "$'\n'" > "
+        fortune | cowsay -f tux
+  '';
+        #zprof.enable = true;
+        /*echo '
         .--.
        |o_o |      ______       ______
        |:_/ |           /      l          l      l
       //   \ \         /       l______    l______l
      (|     | )       /               l   l      l
     /`\_   _/`\      /______    ______l   l      l
-    \___)=(___/'
-  '';
-  	#zprof.enable = true;
+    \___)=(___/'*/
+
   };
   
   imports = [

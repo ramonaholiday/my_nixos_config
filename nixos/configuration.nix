@@ -215,7 +215,6 @@
 		hyfetch
 		hypridle
 		hyprlock
-		hyprpaper
 		hyprpicker
 		hyprpolkitagent
 		hyprshot
@@ -241,7 +240,8 @@
 		qbittorrent
 		sl
 		supertux
-		supertuxkart
+                supertuxkart
+                swaybg
 		toilet
 		tree
 		tty-clock
