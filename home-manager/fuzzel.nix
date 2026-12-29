@@ -4,7 +4,7 @@
 		enable = true;
 		settings = {
 			main = {
-				icons-enabled = "no";
+				icon-heme = "Papirus";
 			};
 			colors = {
 				background = "1e1e2ebf";
