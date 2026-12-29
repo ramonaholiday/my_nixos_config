@@ -32,6 +32,7 @@
                 delgens = "sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations";
                 ed = "vim";
                 ednoc1 = "cd ~/my_nixos_config && vim home-manager/noctalia1.nix";
+                ednoc2 = "cd ~/my_nixos_config && vim home-manager/noctalia2.nix";
                 gush = ''git add * && git commit -am "penis" && git push -f'';
                 lsgens = "sudo nix-env --profile /nix/var/nix/profiles/system --list-generations";
                 pf = "poweroff";

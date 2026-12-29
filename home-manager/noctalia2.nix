@@ -909,7 +909,7 @@
       "type" = "session";
     };
     "active_window" = {
-      "empty_label" = "Noctalia Shell";
+      "empty_label" = "";
       "icon_size" = 16;
       "max_length" = 800;
       "min_length" = 0;
