@@ -262,10 +262,13 @@
                 nix-converter
                 wl-clipboard
                 xinit
+                (pkgs.bottles.override {
+                    removeWarningPopup = true;
+                  })
 		(pkgs.catppuccin-sddm.override {
 			flavor = "mocha";
 			accent = "mauve";
-		})
+                      })
    ];
 
   fonts = {
