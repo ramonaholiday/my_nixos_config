@@ -633,7 +633,7 @@
       "widget_spacing" = 5;
       "capsule_padding" = 3;
       "font_weight" = 500;
-      "margin_edge" = 5;
+      "margin_edge" = 10;
       "margin_ends" = 10;
       "start" = [
         "group:g3"
