@@ -36,7 +36,7 @@ let
 		        allow_tearing = false,
 		        -- layout = "dwindle",
 		        -- layout = "master",
-		        layout = "dwindle",
+		        layout = "scrolling",
 		    },
 		
 		    decoration = {

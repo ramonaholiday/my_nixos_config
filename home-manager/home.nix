@@ -29,7 +29,7 @@
   		edhypr = "cd ~/my_nixos_config && vim home-manager/hyprland.nix";
   		mntsda1 = "mount /dev/sda1 /mnt";
   		rb = "cd ~/my_nixos_config && ./rebuild.sh";
-                delgens = "sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations";
+                rmgens = "sudo nix-env --profile /nix/var/nix/profiles/system --delete-generations";
                 ed = "vim";
                 ednoc1 = "cd ~/my_nixos_config && vim home-manager/noctalia1.nix";
                 ednoc2 = "cd ~/my_nixos_config && vim home-manager/noctalia2.nix";
