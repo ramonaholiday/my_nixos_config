@@ -219,7 +219,8 @@
 		librewolf
 		links2
 		luciole
-		mako
+                mako
+                mpv
 		nix-search-tv
                 papirus-icon-theme
 		pfetch
@@ -236,7 +237,6 @@
 		usbutils
 		vim
 		vimPlugins.auto-pairs
-		vlc
 		vmpk
 		wget
 		wine
