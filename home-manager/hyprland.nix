@@ -34,9 +34,9 @@ let
 		
 		        resize_on_border = true,
 		        allow_tearing = false,
-		        -- layout = "dwindle",
+		        layout = "dwindle",
 		        -- layout = "master",
-		        layout = "scrolling",
+		        -- layout = "scrolling",
 		    },
 		
 		    decoration = {
