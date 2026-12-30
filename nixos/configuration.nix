@@ -2,8 +2,7 @@
 
 {
 
-  imports =
-    [
+  imports = [
       ./hardware-configuration.nix
     ];
 
@@ -44,25 +43,6 @@
   	};
   };
   
-  /*services.desktopManager.plasma6.enable = true;
-  environment.plasma6.excludePackages = with pkgs; [
-      kdePackages.akonadi
-      kdePackages.akregator
-      kdePackages.discover
-      kdePackages.dolphin
-      kdePackages.kate
-      kdePackages.kmail
-      kdePackages.konsole
-      kdePackages.kontact
-      kdePackages.ktnef
-      kdePackages.kwallet
-      kdePackages.kwalletmanager
-      kdePackages.merkuro
-      kdePackages.plasma-systemmonitor
-      kdePackages.spectacle
-      kdePackages.systemsettings
-      ];*/
-
       nix.gc = {
         automatic = true;
         dates = "daily";
@@ -74,7 +54,6 @@
       xwayland.enable = true;
     };
     security.pam.services.swaylock = {};
-    # programs.waybar.enable = true;
 
     xdg.portal = {
     	enable = true;
@@ -136,6 +115,9 @@
       enable = true;
       powerOnBoot = false;
     };
+
+    virtualisation.libvirtd.enable = true;
+    programs.virt-manager.enable = true;
 
     services.pulseaudio.enable = false;
     security.rtkit.enable = true;
