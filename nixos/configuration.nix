@@ -223,7 +223,7 @@
                 mpv
 		nix-search-tv
                 papirus-icon-theme
-		pfetch
+                pfetch
 		python3
 		qbittorrent
 		sl

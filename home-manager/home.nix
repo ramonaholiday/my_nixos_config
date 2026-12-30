@@ -38,6 +38,7 @@
                 pf = "poweroff";
                 xopen = "xdg-open";
                 flupd = "cd ~/my_nixos_config && nix flake update nixpkgs home-manager";
+                gc = "nix-collect-garbage";
   	};
   initContent = ''
         PROMPT=""$'\n'" %~ "$'\n'" > "
