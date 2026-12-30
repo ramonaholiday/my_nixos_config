@@ -213,7 +213,8 @@
 		gcc
 		geode-cli
 		git
-		github-cli
+                github-cli
+                gnome-boxes
 		htop
 		hyfetch
 		hypridle
