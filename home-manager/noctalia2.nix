@@ -341,8 +341,8 @@
       "capsule_border" = "on_primary_container";
       "capsule_fill" = "surface_container";
       "enabled" = true;
-      "position" = "left";
-      "radius_bottom_left" = 0;
+      "position" = "top";
+      "radius_bottom_left" = 10;
       "smart_auto_hide" = false;
       "capsule_group" = [
         {
@@ -404,7 +404,7 @@
       "color" = "primary";
       "padding" = 7;
       "panel_overlap" = 0;
-      "radius_top_right" = 10;
+      "radius_top_right" = 0;
       "show_on_workspace_switch" = true;
       "show_tooltip" = true;
       "widget_spacing" = 5;

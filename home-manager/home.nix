@@ -62,8 +62,8 @@
   	./themes.nix
   	./vim.nix
         ./kitty.nix
-        ./noctalia1.nix
-        #./noctalia2.nix
+        #./noctalia1.nix
+        ./noctalia2.nix
   ];
   
   services.hyprpolkitagent.enable = true;
