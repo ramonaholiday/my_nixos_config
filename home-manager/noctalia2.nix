@@ -433,7 +433,7 @@
       "hover_highlight" = true;
       "reserve_space" = true;
       "shadow" = false;
-      "thickness" = 36;
+      "thickness" = 30;
       "auto_hide_reserve_space" = true;
       "font_scale" = 1;
       "radius_top_left" = 0;
