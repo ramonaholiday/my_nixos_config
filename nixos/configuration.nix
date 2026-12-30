@@ -197,7 +197,8 @@
 
     environment.systemPackages = with pkgs; [
 		adwsteamgtk
-		ardour
+                ardour
+                bottles
 		brightnessctl
 		catppuccin-cursors
 		cava
