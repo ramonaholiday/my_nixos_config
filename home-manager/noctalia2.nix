@@ -688,17 +688,6 @@
           "shortcut" = "1";
         }
         {
-          "command" = "";
-          "countdown_seconds" = 0;
-          "enabled" = true;
-          "label" = "";
-          "lockscreen_shortcut" = "";
-          "variant" = "default";
-          "action" = "logout";
-          "glyph" = "";
-          "shortcut" = "2";
-        }
-        {
           "enabled" = true;
           "lockscreen_shortcut" = "";
           "variant" = "destructive";
@@ -708,6 +697,17 @@
           "shortcut" = "5";
           "action" = "shutdown";
           "command" = "";
+        }
+        {
+          "command" = "";
+          "countdown_seconds" = 0;
+          "enabled" = true;
+          "label" = "";
+          "lockscreen_shortcut" = "";
+          "variant" = "default";
+          "action" = "logout";
+          "glyph" = "";
+          "shortcut" = "2";
         }
         {
           "shortcut" = "4";
@@ -909,11 +909,11 @@
       "type" = "session";
     };
     "active_window" = {
-      "empty_label" = "";
+      "empty_label" = "Noctalia Shell";
       "icon_size" = 16;
       "max_length" = 800;
       "min_length" = 0;
-      "show_empty_label" = false;
+      "show_empty_label" = true;
       "title_scroll" = "none";
       "type" = "active_window";
       "display" = "text_only";
