@@ -127,7 +127,7 @@ let
 
                 hl.animation({ leaf = "global", enabled = true, speed = 10, bezier = "default" })
                 hl.animation({ leaf = "border", enabled = true,  speed = 5.39, bezier = "easeOutQuint" })
-                hl.animation({ leaf = "windows", enabled = true,  speed = 4.79, spring = "easy", style = "slide" })
+                hl.animation({ leaf = "windows", enabled = true,  speed = 4.79, spring = "easy", style = "popin 50%" })
                 hl.animation({ leaf = "fade", enabled = true,  speed = 3.03, bezier = "quick" })
                 hl.animation({ leaf = "layers", enabled = true,  speed = 3.81, bezier = "easeOutQuint" })
                 hl.animation({ leaf = "workspaces", enabled = true,  speed = 1.94, bezier = "linear", style = "slide" })
