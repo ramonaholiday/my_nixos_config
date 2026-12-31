@@ -245,6 +245,7 @@
                 fortune
                 hyprsunset
                 nix-converter
+                vscodium
                 wl-clipboard
                 xinit
                 (pkgs.bottles.override {
