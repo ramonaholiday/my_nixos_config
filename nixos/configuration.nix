@@ -205,7 +205,6 @@
 		hyprlock
 		hyprpicker
 		hyprpolkitagent
-		hyprshot
 		hyprshutdown
 		inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
 		jq
@@ -221,12 +220,10 @@
 		luciole
                 mako
                 mpv
-		nix-search-tv
                 papirus-icon-theme
                 pfetch
 		python3
 		qbittorrent
-		sl
 		supertux
                 supertuxkart
                 swaybg
