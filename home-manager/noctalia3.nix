@@ -835,7 +835,7 @@
     "default" = {
       "border" = "primary";
       "capsule_border_width" = 1;
-      "padding" = 7;
+      "padding" = 5;
       "panel_overlap" = 0;
       "radius_bottom_right" = 0;
       "thickness" = 25;
