@@ -59,7 +59,7 @@ let
 		    },
 		
 		    animations = {
-		        enabled = false,
+		        enabled = true,
 		    },
 		})
   
