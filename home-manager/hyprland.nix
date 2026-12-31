@@ -59,7 +59,7 @@ let
 		    },
 		
 		    animations = {
-		        enabled = true,
+		        enabled = false,
 		    },
 		})
   
@@ -206,7 +206,7 @@ let
 
 		hl.on("hyprland.start", function()
 		  hl.exec_cmd("swaybg -m fill -i ~/my_nixos_config/home-manager/nixos.png")
-		  hl.exec_cmd("noctalia")
+		  -- hl.exec_cmd("noctalia")
 		end)
 	'';
 in {
