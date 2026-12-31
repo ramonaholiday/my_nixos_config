@@ -131,7 +131,7 @@ let
                 hl.animation({ leaf = "fade", enabled = true,  speed = 3.03, bezier = "quick" })
                 hl.animation({ leaf = "layers", enabled = true,  speed = 3.81, bezier = "easeOutQuint" })
                 hl.animation({ leaf = "workspaces", enabled = true,  speed = 1.94, bezier = "linear", style = "slide" })
-                hl.animation({ leaf = "zoomFactor", enabled = true, speed = 7, bezier = "quick" })
+                hl.animation({ leaf = "zoomFactor", enabled = false, speed = 7, bezier = "quick" })
 		
 		local mainMod = "SUPER"
 		
@@ -204,15 +204,15 @@ let
 		    float = true,
                 })
 
-		hl.on("hyprland.start", function()
-		  hl.exec_cmd("swaybg -m fill -i ~/my_nixos_config/home-manager/nixos.png")
-		  hl.exec_cmd("noctalia")
-		end)
-	'';
+                hl.on("hyprland.start", function()
+                  hl.exec_cmd("swaybg -m fill -i ~/my_nixos_config/home-manager/nixos.png")
+                  -- hl.exec_cmd("noctalia")
+                end)
+        '';
 in {
-	wayland.windowManager.hyprland = {
-		enable = true;
-		configType = "lua";
-		extraConfig = builtins.readFile hyprlandLua;
-	};
+  wayland.windowManager.hyprland = {
+    enable = true;
+    configType = "lua";
+    extraConfig = builtins.readFile hyprlandLua;
+  };
 }
