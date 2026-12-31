@@ -941,7 +941,7 @@
     "workspaces" = {
       "capsule_padding" = 0;
       "focused_color" = "secondary";
-      "style" = "minimal";
+      "style" = "focus_hint";
       "type" = "workspaces";
       "capsule_radius" = "auto";
       "empty_color" = "primary";
