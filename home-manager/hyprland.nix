@@ -23,7 +23,7 @@ let
 		hl.config({
 		    general = {
 		        gaps_in = 5,
-		        gaps_out = 0,
+		        gaps_out = 10,
 		
 		        border_size = 1,
 		
