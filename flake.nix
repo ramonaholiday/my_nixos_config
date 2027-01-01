@@ -52,10 +52,10 @@
             	      enable = true;
             	      defaultApplications = {
             	        "application.json" = "vim.desktop";
-            	        "audio/mpeg" = "smplayer.desktop";
+            	        "audio/mpeg" = "mpv.desktop";
             	        "text/html" = "librewolf.desktop";
             	        "text/plain" = "vim.desktop";
-            	        "video/mp4" = "smplayer.desktop";
+            	        "video/mp4" = "mpv.desktop";
             	        "x-scheme-handler/about" = "librewolf.desktop";
             	        "x-scheme-handler/http" = "librewolf.desktop";
             	        "x-scheme-handler/https" = "librewolf.desktop";

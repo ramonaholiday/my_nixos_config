@@ -219,11 +219,11 @@
 		links2
 		luciole
                 mako
+                mpv
                 papirus-icon-theme
                 pfetch
 		python3
                 qbittorrent
-                smplayer
 		supertux
                 supertuxkart
                 swaybg
