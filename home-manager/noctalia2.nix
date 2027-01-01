@@ -873,7 +873,7 @@
     };
     "clock" = {
       "capsule_radius" = "auto";
-      "format" = "{:%b %d, %H:%M}";
+      "format" = "{:%b %d  %H:%M}";
       "type" = "clock";
       "vertical_format" = "{:%H%n%M}";
     };
