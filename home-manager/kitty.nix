@@ -20,15 +20,15 @@
 			color4 = "#7aa2f7";
 			color5 = "#f6aab7";
 			color6 = "#7dcfff";
+			color7 = "#ffffff";
 			color8 = "#414868";
-			color7 = "#c0caf5";
 			color9 = "#f7768e";
 			color10 = "#73daca";
 			color11 = "#e0af68";
 			color12 = "#7aa2f7";
 			color13 = "#f6aab7";
 			color14 = "#7dcfff";
-			color15 = "#c0caf5";
+			color15 = "#ffffff";
 			text_fg_override_threshold = "4.5 ratio";
 			shell = "zsh";
 		};
