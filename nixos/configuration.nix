@@ -185,21 +185,15 @@
                 bottles
 		brightnessctl
 		catppuccin-cursors
-		cava
-		cbonsai
 		chromium
-		cmatrix
 		cowsay
-		durdraw
 		extremetuxracer
 		fastfetch
-		figlet
 		gcc
 		geode-cli
 		git
                 github-cli
                 gnome-boxes
-		htop
 		hyfetch
 		hypridle
 		hyprlock
@@ -213,7 +207,6 @@
 		kdePackages.kmines
 		kitty
 		krita
-		lavat
 		libreoffice
 		librewolf
 		links2
@@ -221,13 +214,11 @@
                 mako
                 mpv
                 papirus-icon-theme
-                pfetch
 		python3
                 qbittorrent
 		supertux
                 supertuxkart
                 swaybg
-		toilet
 		tree
 		tty-clock
 		unzip
