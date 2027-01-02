@@ -15,7 +15,7 @@ let
 		local browser2 = "chromium"
 		local screenshotter = "hyprshot --mode region --clipboard-only"
 		-- local discord = "xdg-open https://discord.com/channels/@me"
-		local discord = "concord"
+		local discord = "kitty -e 'concord'"
 		
 		hl.env("XCURSOR_SIZE", "24")
                 hl.env("HYPRCURSOR_SIZE", "24")
