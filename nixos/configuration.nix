@@ -186,7 +186,8 @@
 		brightnessctl
 		catppuccin-cursors
 		chromium
-		cowsay
+                concord-tui
+                cowsay
 		extremetuxracer
 		fastfetch
 		gcc
