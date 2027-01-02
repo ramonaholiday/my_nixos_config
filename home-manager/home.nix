@@ -34,6 +34,7 @@
                 ednoc1 = "cd ~/my_nixos_config && vim home-manager/noctalia1.nix";
                 ednoc2 = "cd ~/my_nixos_config && vim home-manager/noctalia2.nix";
                 ednoc3 = "cd ~/my_nixos_config && vim home-manager/noctalia3.nix";
+                ednoc4 = "cd ~/my_nixos_config && vim home-manager/noctalia4.nix";
                 gush = ''git add * && git commit -am "penis" && git push -f'';
                 lsgens = "sudo nix-env --profile /nix/var/nix/profiles/system --list-generations";
                 pf = "poweroff";
@@ -66,8 +67,9 @@
   	./vim.nix
         ./kitty.nix
         #./noctalia1.nix
-        ./noctalia2.nix
+        #./noctalia2.nix
         #./noctalia3.nix
+        ./noctalia4.nix
   ];
   
   services.hyprpolkitagent.enable = true;
